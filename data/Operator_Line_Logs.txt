@@ -1,0 +1,299 @@
+SIMULATED OPERATOR LOGS - made-up entries to match the simulated timeline data. Not real IQMS records.
+Shift 1 = 06:00-14:00, Shift 2 = 14:00-22:00. Times are taken from the out-of-spec readings, to the minute.
+======================================================================
+
+DATE: 2026-12-01 | SHIFT 1 | LINE 1 | OPERATOR: J. Operator-A
+RUN: 1/2 IPS SDR 11  (data sheet: IPS 0.5)
+08:00  started run
+08:04  line went down between 08:04 and 08:07. haul off sped up on its own
+08:07  line back up
+08:08  started saving pipe
+
+DATE: 2026-12-01 | SHIFT 2 | LINE 2 | OPERATOR: T. Operator-D
+RUN: 6 DIPS SDR 11  (data sheet: DIPS 6)
+16:00  started run
+had some trouble around 16:05, running ok now
+
+DATE: 2026-12-02 | SHIFT 1 | LINE 2 | OPERATOR: M. Operator-B
+RUN: 3/4 IPS SDR 11  (data sheet: IPS 0.75)
+08:00  started run
+08:04  puller slowed down, wall building up. line down around 08:04 to 08:08
+08:08  line back up
+08:09  started saving pipe
+
+DATE: 2026-12-02 | SHIFT 2 | LINE 3 | OPERATOR: R. Operator-C
+RUN: 8 DIPS SDR 11  (data sheet: DIPS 8)
+16:00  started run
+(no downtime notes submitted)
+
+DATE: 2026-12-03 | SHIFT 1 | LINE 3 | OPERATOR: J. Operator-A
+RUN: 1 IPS SDR 11  (data sheet: IPS 1)
+08:00  started run
+08:03  lost vacuum in the tank. line down around 08:03 to 08:06
+08:06  line back up
+08:07  started saving pipe
+
+DATE: 2026-12-03 | SHIFT 2 | LINE 4 | OPERATOR: T. Operator-D
+RUN: 10 DIPS SDR 11  (data sheet: DIPS 10)
+16:00  started run
+16:03  line went down, puller surge, pipe going under
+
+DATE: 2026-12-04 | SHIFT 1 | LINE 4 | OPERATOR: M. Operator-B
+RUN: 1-1/4 IPS SDR 11  (data sheet: IPS 1.25)
+08:00  started run
+08:04  problem on line, puller surge, pipe going under. down till about 08:07
+08:07  line back up
+08:08  started saving pipe
+
+DATE: 2026-12-04 | SHIFT 2 | LINE 1 | OPERATOR: R. Operator-C
+RUN: 12 DIPS SDR 11  (data sheet: DIPS 12)
+16:00  started run
+16:04  line went down between 16:04 and 16:07. line speed dropped, pipe coming out heavy
+16:07  line back up
+16:08  started saving pipe
+
+DATE: 2026-12-05 | SHIFT 1 | LINE 1 | OPERATOR: J. Operator-A
+RUN: 1-1/2 IPS SDR 11  (data sheet: IPS 1.5)
+08:00  started run
+haul off dragging / slipping. fixed. didnt write down time
+
+DATE: 2026-12-05 | SHIFT 2 | LINE 2 | OPERATOR: T. Operator-D
+RUN: 14 DIPS SDR 11  (data sheet: DIPS 14)
+16:00  started run
+16:03  cooling water issue on spray tank. line down around 16:03 to 16:06
+16:06  line back up
+16:07  started saving pipe
+
+DATE: 2026-12-06 | SHIFT 1 | LINE 2 | OPERATOR: M. Operator-B
+RUN: 2 IPS SDR 11  (data sheet: IPS 2)
+08:00  started run
+08:05  line went down, vacuum pump acting up, OD moving
+
+DATE: 2026-12-06 | SHIFT 2 | LINE 3 | OPERATOR: R. Operator-C
+RUN: 16 DIPS SDR 11  (data sheet: DIPS 16)
+16:00  started run
+(no downtime notes submitted)
+
+DATE: 2026-12-07 | SHIFT 1 | LINE 3 | OPERATOR: J. Operator-A
+RUN: 3 IPS SDR 11  (data sheet: IPS 3)
+08:00  started run
+(no downtime notes submitted)
+
+DATE: 2026-12-07 | SHIFT 2 | LINE 4 | OPERATOR: T. Operator-D
+RUN: 18 DIPS SDR 11  (data sheet: DIPS 18)
+(no start time entered)
+16:09  saving good pipe again
+
+DATE: 2026-12-08 | SHIFT 1 | LINE 4 | OPERATOR: M. Operator-B
+RUN: 4 IPS SDR 11  (data sheet: IPS 4)
+08:00  started run
+08:04  puller slowed down, wall building up. line down around 08:04 to 08:07
+08:07  line back up
+08:08  started saving pipe
+
+DATE: 2026-12-08 | SHIFT 2 | LINE 1 | OPERATOR: R. Operator-C
+RUN: 20 DIPS SDR 11  (data sheet: DIPS 20)
+16:00  started run
+16:04  problem on line, lost vacuum in the tank. down till about 16:07
+16:07  line back up
+16:08  started saving pipe
+
+DATE: 2026-12-09 | SHIFT 1 | LINE 1 | OPERATOR: J. Operator-A
+RUN: 5 IPS SDR 11  (data sheet: IPS 5)
+08:00  started run
+08:05  line went down between 08:05 and 08:08. lost vacuum in the tank
+08:08  line back up
+08:09  started saving pipe
+
+DATE: 2026-12-09 | SHIFT 2 | LINE 2 | OPERATOR: T. Operator-D
+RUN: 24 DIPS SDR 11  (data sheet: DIPS 24)
+(no start time entered)
+16:04  line went down between 16:04 and 16:08. haul off sped up on its own
+16:08  line back up
+16:09  started saving pipe
+
+DATE: 2026-12-10 | SHIFT 1 | LINE 2 | OPERATOR: M. Operator-B
+RUN: 6 IPS SDR 11  (data sheet: IPS 6)
+08:00  started run
+08:04  puller speed jumped, wall getting thin. line down around 08:04 to 08:08
+08:08  line back up
+08:09  started saving pipe
+
+DATE: 2026-12-10 | SHIFT 2 | LINE 3 | OPERATOR: R. Operator-C
+RUN: 20mm SDR 11  (data sheet: Metric 20mm)
+(no start time entered)
+16:03  haul off dragging / slipping. line down around 16:03 to 16:06
+16:06  line back up
+16:07  started saving pipe
+
+DATE: 2026-12-11 | SHIFT 1 | LINE 3 | OPERATOR: J. Operator-A
+RUN: 8 IPS SDR 11  (data sheet: IPS 8)
+08:00  started run
+had some trouble around 08:04, running ok now
+
+DATE: 2026-12-11 | SHIFT 2 | LINE 4 | OPERATOR: T. Operator-D
+RUN: 25mm SDR 11  (data sheet: Metric 25mm)
+(no start time entered)
+16:04  problem on line, vacuum pump acting up, OD moving. down till about 16:08
+16:08  line back up
+16:09  started saving pipe
+
+DATE: 2026-12-12 | SHIFT 1 | LINE 4 | OPERATOR: M. Operator-B
+RUN: 10 IPS SDR 11  (data sheet: IPS 10)
+08:00  started run
+08:05  problem on line, cooling water issue on spray tank. down till about 08:08
+08:08  line back up
+08:09  started saving pipe
+
+DATE: 2026-12-12 | SHIFT 2 | LINE 1 | OPERATOR: R. Operator-C
+RUN: 32mm SDR 11  (data sheet: Metric 32mm)
+16:00  started run
+(no downtime notes submitted)
+
+DATE: 2026-12-13 | SHIFT 1 | LINE 1 | OPERATOR: J. Operator-A
+RUN: 12 IPS SDR 11  (data sheet: IPS 12)
+08:00  started run
+08:07  line back up
+
+DATE: 2026-12-13 | SHIFT 2 | LINE 2 | OPERATOR: T. Operator-D
+RUN: 40mm SDR 11  (data sheet: Metric 40mm)
+(no start time entered)
+16:04  line went down between 16:04 and 16:08. line speed dropped, pipe coming out heavy
+16:08  line back up
+16:09  started saving pipe
+
+DATE: 2026-12-14 | SHIFT 1 | LINE 2 | OPERATOR: M. Operator-B
+RUN: 14 IPS SDR 11  (data sheet: IPS 14)
+08:00  started run
+08:04  problem on line, line speed dropped, pipe coming out heavy. down till about 08:07
+08:07  line back up
+08:08  started saving pipe
+
+DATE: 2026-12-14 | SHIFT 2 | LINE 3 | OPERATOR: R. Operator-C
+RUN: 50mm SDR 11  (data sheet: Metric 50mm)
+16:00  started run
+(no downtime notes submitted)
+
+DATE: 2026-12-15 | SHIFT 1 | LINE 3 | OPERATOR: J. Operator-A
+RUN: 16 IPS SDR 11  (data sheet: IPS 16)
+(no start time entered)
+(no downtime notes submitted)
+
+DATE: 2026-12-15 | SHIFT 2 | LINE 4 | OPERATOR: T. Operator-D
+RUN: 63mm SDR 11  (data sheet: Metric 63mm)
+(no start time entered)
+puller surge, pipe going under. fixed. didnt write down time
+
+DATE: 2026-12-16 | SHIFT 1 | LINE 4 | OPERATOR: M. Operator-B
+RUN: 18 IPS SDR 11  (data sheet: IPS 18)
+08:00  started run
+08:04  line down around 08:04
+08:08  started saving pipe
+
+DATE: 2026-12-16 | SHIFT 2 | LINE 1 | OPERATOR: R. Operator-C
+RUN: 75mm SDR 11  (data sheet: Metric 75mm)
+(no start time entered)
+16:06  line back up
+
+DATE: 2026-12-17 | SHIFT 1 | LINE 1 | OPERATOR: J. Operator-A
+RUN: 20 IPS SDR 11  (data sheet: IPS 20)
+08:00  started run
+08:04  line went down between 08:04 and 08:07. line speed dropped, pipe coming out heavy
+08:07  line back up
+08:08  started saving pipe
+
+DATE: 2026-12-17 | SHIFT 2 | LINE 2 | OPERATOR: T. Operator-D
+RUN: 90mm SDR 11  (data sheet: Metric 90mm)
+(no start time entered)
+(no downtime notes submitted)
+
+DATE: 2026-12-18 | SHIFT 1 | LINE 2 | OPERATOR: M. Operator-B
+RUN: 24 IPS SDR 11  (data sheet: IPS 24)
+08:00  started run
+(no downtime notes submitted)
+
+DATE: 2026-12-18 | SHIFT 2 | LINE 3 | OPERATOR: R. Operator-C
+RUN: 110mm SDR 11  (data sheet: Metric 110mm)
+(no start time entered)
+16:05  puller speed jumped, wall getting thin. line down around 16:05 to 16:08
+16:08  line back up
+16:09  started saving pipe
+
+DATE: 2026-12-19 | SHIFT 1 | LINE 3 | OPERATOR: J. Operator-A
+RUN: 1/2 CTS SDR 11  (data sheet: CTS 0.5)
+(no start time entered)
+08:05  line went down, puller speed jumped, wall getting thin
+
+DATE: 2026-12-19 | SHIFT 2 | LINE 4 | OPERATOR: T. Operator-D
+RUN: 125mm SDR 11  (data sheet: Metric 125mm)
+(no start time entered)
+16:04  line went down between 16:04 and 16:08. haul off dragging / slipping
+16:08  line back up
+16:09  started saving pipe
+
+DATE: 2026-12-20 | SHIFT 1 | LINE 4 | OPERATOR: M. Operator-B
+RUN: 3/4 CTS SDR 11  (data sheet: CTS 0.75)
+08:00  started run
+08:04  line went down between 08:04 and 08:07. haul off dragging / slipping
+08:07  line back up
+08:08  started saving pipe
+
+DATE: 2026-12-20 | SHIFT 2 | LINE 1 | OPERATOR: R. Operator-C
+RUN: 160mm SDR 11  (data sheet: Metric 160mm)
+16:00  started run
+line was acting up earlier this shift, adjusted it
+
+DATE: 2026-12-21 | SHIFT 1 | LINE 1 | OPERATOR: J. Operator-A
+RUN: 1 CTS SDR 11  (data sheet: CTS 1)
+(no start time entered)
+(no downtime notes submitted)
+
+DATE: 2026-12-21 | SHIFT 2 | LINE 2 | OPERATOR: T. Operator-D
+RUN: 180mm SDR 11  (data sheet: Metric 180mm)
+16:00  started run
+16:04  line went down, haul off sped up on its own
+
+DATE: 2026-12-22 | SHIFT 1 | LINE 2 | OPERATOR: M. Operator-B
+RUN: 1-1/4 CTS SDR 11  (data sheet: CTS 1.25)
+(no start time entered)
+08:04  problem on line, puller surge, pipe going under. down till about 08:07
+08:07  line back up
+08:08  started saving pipe
+
+DATE: 2026-12-22 | SHIFT 2 | LINE 3 | OPERATOR: R. Operator-C
+RUN: 200mm SDR 11  (data sheet: Metric 200mm)
+(no start time entered)
+(no downtime notes submitted)
+
+DATE: 2026-12-23 | SHIFT 1 | LINE 3 | OPERATOR: J. Operator-A
+RUN: 1-1/2 CTS SDR 11  (data sheet: CTS 1.5)
+08:00  started run
+08:05  line went down between 08:05 and 08:09. puller slowed down, wall building up
+08:09  line back up
+08:10  started saving pipe
+
+DATE: 2026-12-23 | SHIFT 2 | LINE 4 | OPERATOR: T. Operator-D
+RUN: 225mm SDR 11  (data sheet: Metric 225mm)
+16:00  started run
+16:03  line down around 16:03
+16:07  started saving pipe
+
+DATE: 2026-12-24 | SHIFT 1 | LINE 4 | OPERATOR: M. Operator-B
+RUN: 2 CTS SDR 11  (data sheet: CTS 2)
+08:00  started run
+08:03  line went down, cooling water issue on spray tank
+
+DATE: 2026-12-24 | SHIFT 2 | LINE 1 | OPERATOR: R. Operator-C
+RUN: 250mm SDR 11  (data sheet: Metric 250mm)
+(no start time entered)
+puller speed jumped, wall getting thin. fixed. didnt write down time
+
+DATE: 2026-12-25 | SHIFT 1 | LINE 1 | OPERATOR: J. Operator-A
+RUN: 4 DIPS SDR 11  (data sheet: DIPS 4)
+08:00  started run
+had some trouble around 08:05, running ok now
+
+DATE: 2026-12-25 | SHIFT 2 | LINE 2 | OPERATOR: T. Operator-D
+RUN: 315mm SDR 11  (data sheet: Metric 315mm)
+16:00  started run
+16:04  line went down, haul off dragging / slipping
